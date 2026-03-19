@@ -1,0 +1,3 @@
+Results/*.txt
+__pycache__/
+*.pyc
